@@ -1,44 +1,186 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech News Today - Activity 1</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uno's Page</title>
 </head>
 <body>
 
-    <div class="page-wrapper">
+  <header>
+    <h1>Uno</h1>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#goals">Goals</a> |
+      <a href="#table">Table</a>
+    </nav>
+  </header>
 
-        <div class="top-section">
-            <h1>Tech News Today</h1>
-            <div>Bringing you the latest in Web Development</div>
-        </div>
+  <main>
 
-        <div class="menu-section">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">HTML Basics</a></li>
-                <li><a href="#">CSS Styling</a></li>
-                <li><a href="#">Contact Us</a></li>
-            </ul>
-        </div>
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hi! My name is Uno. I like to play video games and stay with my computer. I am currently learning web development and enjoying every bit of it!</p>
 
-        <div class="content-section">
-            <h2>Why Semantic HTML Matters</h2>
-            <div class="author-date">By Jane Doe - Published June 15, 2026</div>
-            
-            <p>Semantic HTML introduces meaning to the web page rather than just presentation. It is a cornerstone of modern web development, ensuring that our applications are structurally sound.</p>
-            
-            <p>When you use tags that accurately describe the content they contain, you are directly communicating the structure of your document to search engines and assistive technologies like screen readers.</p>
-        </div>
+      <blockquote>
+        <q>The best way to learn is to build things you love.</q>
+      </blockquote>
 
-        <div class="bottom-section">
-            <div>&copy; 2026 Tech News Today. All rights reserved.</div>
-            <div>Built for Web Development 101</div>
-        </div>
+      <address>
+        Contact me: <a href="mailto:sivasakjaiinsom@gmail.com">sivasakjaiinsom@gmail.com</a>
+      </address>
+    </section>
 
-    </div>
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+
+      <h3>My Skills</h3>
+      <ul>
+        <li>HTML</li>
+        <li>Problem Solving</li>
+        <li>Computer Literacy</li>
+      </ul>
+
+      <h3>Technologies I Want to Learn</h3>
+      <ol>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+      </ol>
+
+      <h3>Glossary</h3>
+      <dl>
+        <dt>HTML</dt>
+        <dd>The structure of a web page</dd>
+        <dt>CSS</dt>
+        <dd>The style of a web page</dd>
+        <dt>JavaScript</dt>
+        <dd>Adds interactivity to a web page</dd>
+      </dl>
+    </section>
+
+    <!-- Goals -->
+    <section id="goals">
+      <h2>Goals</h2>
+      <ol>
+        <li>Learn HTML and CSS properly</li>
+        <li>Build my own personal website</li>
+        <li>Create a web game for fun</li>
+      </ol>
+
+      <p>I use <abbr title="HyperText Markup Language">HTML</abbr> to build web pages and I love it!</p>
+    </section>
+
+    <!-- Code Block -->
+    <section>
+      <h2>My Favorite Code</h2>
+      <pre><code>function play() {
+  console.log("Uno is playing a game!");
+}
+play();</code></pre>
+    </section>
+
+    <!-- Generic Elements -->
+    <section>
+      <h2>Div and Span</h2>
+      <div>I am Uno and I love coding and gaming!</div>
+      <p>My favorite game right now is <span>Minecraft</span>.</p>
+    </section>
+
+    <!-- Links -->
+    <section>
+      <h2>Links</h2>
+      <a href="https://developer.mozilla.org" target="_blank">Learn HTML on MDN</a> <br>
+      <a href="mailto:sivasakjaiinsom@gmail.com">Email Uno</a> <br>
+      <a href="#about">Back to About Me</a>
+    </section>
+
+    <!-- Table -->
+    <section id="table">
+      <h2>My Weekly Schedule</h2>
+      <table border="1">
+        <caption>Uno's Weekly Plan</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Activity</th>
+            <th scope="col">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Study HTML</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>Play Video Games</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Build a Project</td>
+            <td>2</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="2" scope="colgroup">Total Hours</th>
+            <td>7 hours</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <!-- Display Types -->
+    <section>
+      <h2>Display Types Demo</h2>
+
+      <p><strong>Block:</strong></p>
+      <div style="background: lightblue; padding: 8px;">I am a block element</div>
+      <div style="background: lightgreen; padding: 8px;">I am also a block element</div>
+
+      <p><strong>Inline:</strong></p>
+      <span style="background: yellow; padding: 4px;">Gaming</span>
+      <span style="background: orange; padding: 4px;">Coding</span>
+      <span style="background: pink; padding: 4px;">Learning</span>
+
+      <p><strong>Inline-block:</strong></p>
+      <span style="display: inline-block; background: lightcoral; width: 120px; padding: 8px;">HTML</span>
+      <span style="display: inline-block; background: lightyellow; width: 120px; padding: 8px;">CSS</span>
+
+      <p><strong>None (hidden):</strong></p>
+      <div style="display: none;">You can't see me!</div>
+      <p><em>(nothing above — hidden with display: none)</em></p>
+
+      <p><strong>Flex:</strong></p>
+      <div style="display: flex; gap: 10px;">
+        <div style="background: lightblue; padding: 10px;">HTML</div>
+        <div style="background: lightgreen; padding: 10px;">CSS</div>
+        <div style="background: lightyellow; padding: 10px;">JS</div>
+      </div>
+
+      <p><strong>Grid:</strong></p>
+      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px;">
+        <div style="background: plum; padding: 10px;">Game 1</div>
+        <div style="background: plum; padding: 10px;">Game 2</div>
+        <div style="background: plum; padding: 10px;">Game 3</div>
+        <div style="background: plum; padding: 10px;">Game 4</div>
+        <div style="background: plum; padding: 10px;">Game 5</div>
+        <div style="background: plum; padding: 10px;">Game 6</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Uno — Web Development 1, Day 2</p>
+    <p><a href="mailto:sivasakjaiinsom@gmail.com">sivasakjaiinsom@gmail.com</a></p>
+  </footer>
 
 </body>
 </html>
