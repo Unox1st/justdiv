@@ -4,16 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Uno's Page</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
-    <h1>Uno</h1>
+    <h1>Uno 🎮</h1>
     <nav>
-      <a href="#about">About</a> |
-      <a href="#skills">Skills</a> |
-      <a href="#goals">Goals</a> |
-      <a href="#table">Table</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#goals">Goals</a>
+      <a href="#table">Schedule</a>
     </nav>
   </header>
 
@@ -70,7 +71,6 @@
         <li>Build my own personal website</li>
         <li>Create a web game for fun</li>
       </ol>
-
       <p>I use <abbr title="HyperText Markup Language">HTML</abbr> to build web pages and I love it!</p>
     </section>
 
@@ -86,8 +86,8 @@ play();</code></pre>
     <!-- Generic Elements -->
     <section>
       <h2>Div and Span</h2>
-      <div>I am Uno and I love coding and gaming!</div>
-      <p>My favorite game right now is <span>Minecraft</span>.</p>
+      <div class="box">I am Uno and I love coding and gaming!</div>
+      <p>My favorite game right now is <span class="highlight">Minecraft</span>.</p>
     </section>
 
     <!-- Links -->
@@ -101,7 +101,7 @@ play();</code></pre>
     <!-- Table -->
     <section id="table">
       <h2>My Weekly Schedule</h2>
-      <table border="1">
+      <table>
         <caption>Uno's Weekly Plan</caption>
         <thead>
           <tr>
@@ -141,37 +141,37 @@ play();</code></pre>
       <h2>Display Types Demo</h2>
 
       <p><strong>Block:</strong></p>
-      <div style="background: lightblue; padding: 8px;">I am a block element</div>
-      <div style="background: lightgreen; padding: 8px;">I am also a block element</div>
+      <div class="demo-block">I am a block element</div>
+      <div class="demo-block green">I am also a block element</div>
 
       <p><strong>Inline:</strong></p>
-      <span style="background: yellow; padding: 4px;">Gaming</span>
-      <span style="background: orange; padding: 4px;">Coding</span>
-      <span style="background: pink; padding: 4px;">Learning</span>
+      <span class="demo-inline yellow">Gaming</span>
+      <span class="demo-inline orange">Coding</span>
+      <span class="demo-inline pink">Learning</span>
 
       <p><strong>Inline-block:</strong></p>
-      <span style="display: inline-block; background: lightcoral; width: 120px; padding: 8px;">HTML</span>
-      <span style="display: inline-block; background: lightyellow; width: 120px; padding: 8px;">CSS</span>
+      <span class="demo-inline-block">HTML</span>
+      <span class="demo-inline-block">CSS</span>
 
       <p><strong>None (hidden):</strong></p>
-      <div style="display: none;">You can't see me!</div>
+      <div class="demo-none">You can't see me!</div>
       <p><em>(nothing above — hidden with display: none)</em></p>
 
       <p><strong>Flex:</strong></p>
-      <div style="display: flex; gap: 10px;">
-        <div style="background: lightblue; padding: 10px;">HTML</div>
-        <div style="background: lightgreen; padding: 10px;">CSS</div>
-        <div style="background: lightyellow; padding: 10px;">JS</div>
+      <div class="demo-flex">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JS</div>
       </div>
 
       <p><strong>Grid:</strong></p>
-      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px;">
-        <div style="background: plum; padding: 10px;">Game 1</div>
-        <div style="background: plum; padding: 10px;">Game 2</div>
-        <div style="background: plum; padding: 10px;">Game 3</div>
-        <div style="background: plum; padding: 10px;">Game 4</div>
-        <div style="background: plum; padding: 10px;">Game 5</div>
-        <div style="background: plum; padding: 10px;">Game 6</div>
+      <div class="demo-grid">
+        <div>Game 1</div>
+        <div>Game 2</div>
+        <div>Game 3</div>
+        <div>Game 4</div>
+        <div>Game 5</div>
+        <div>Game 6</div>
       </div>
     </section>
 
